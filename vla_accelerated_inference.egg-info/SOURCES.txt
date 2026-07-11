@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+m2/__init__.py
+m2/adapter.py
+m2/scheduler.py
+scripts/baseline_profile.py
+vla_accelerated_inference.egg-info/PKG-INFO
+vla_accelerated_inference.egg-info/SOURCES.txt
+vla_accelerated_inference.egg-info/dependency_links.txt
+vla_accelerated_inference.egg-info/requires.txt
+vla_accelerated_inference.egg-info/top_level.txt
