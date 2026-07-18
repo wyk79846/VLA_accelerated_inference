@@ -1,0 +1,27 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Generated evaluation videos and experiment outputs
+output/eval/
+output/**/eval/
+output/**/*_results.json
+output/**/operator_inventory.csv
+output/**/profiling*.json
+
+# Local model/checkpoint and runtime caches
+.cache/
+*.safetensors
+*.bin
+*.pt
+*.pth
+
+# Logs and local IDE files
+*.log
+.vscode/
+.idea/
